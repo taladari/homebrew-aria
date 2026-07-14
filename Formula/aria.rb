@@ -13,23 +13,23 @@
 class Aria < Formula
   desc "Memory + team-sync layer for AI coding sessions"
   homepage "https://github.com/ariahq/homebrew-aria"
-  version "0.3.0"
+  version "0.4.0"
   # Source-available; no open-source license. See repo README.
 
   on_macos do
     on_arm do
       url "https://github.com/ariahq/homebrew-aria/releases/download/v#{version}/aria-macos-arm64"
-      sha256 "463f716243032988a00b588fa633b06f6828b3699781f227a65cf914789b58c3"
+      sha256 "b8f9919404dec39bbeb7c37981cb925633eb626c3d2583097b1bebe8d72cef3d"
     end
     on_intel do
       url "https://github.com/ariahq/homebrew-aria/releases/download/v#{version}/aria-macos-x86_64"
-      sha256 "6bf4966707a67207fcd590bac7cebe880339df47ff898775e513b590fb3652e9"
+      sha256 "dca7831d4584ffc3f95ba40ebc8a9bf972aa1e5b27beb660e4b87cdfcf7d583a"
     end
   end
 
   on_linux do
     url "https://github.com/ariahq/homebrew-aria/releases/download/v#{version}/aria-linux-x86_64"
-    sha256 "283c7bb802c24e9a637ca6dae17a07250b4e1a51f0c1a521e115510c1af0ddaa"
+    sha256 "4b44b84a70dc4d2b46c1d12fb895e599d7f32360074d51ebf66c9f5a4f516d8e"
   end
 
   def install
